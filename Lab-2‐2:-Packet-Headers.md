@@ -52,10 +52,13 @@ Wireshark would contain info needed in order to handle and route network packets
 
 ## Switch ping , pcapng wireshark
 
-1. How many bytes are included in the Ethernet header of the ARP response packet (the second one in the capture)? How many are included in the Ethernet footer (i.e. padding)  of this packet?
+1. How many bytes are included in the **Ethernet header of the ARP response packet** (the second one in the capture)? How many are included in the Ethernet footer (i.e. padding)  of this packet?
 
 ![image](https://github.com/lorena-castillo/NET_215/assets/90153977/0de05f4c-b5a4-42c3-b298-0d710ad6e0fd)
 
->There are 32 Bytes 
+There are 32 Bytes in the Etherne header however in the ARP type we only have  2 bytes 
+
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/7bd76ef9-f65c-436c-beb9-e530e7f30438)
+
 
 1. Why is there a footer/padding included in the response packet? (Hint: Check out the 'ARP Request' section at
