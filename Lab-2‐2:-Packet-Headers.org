@@ -8,12 +8,15 @@ Net-215
 
 **Objective: In this lab, students will observe the headers added by various layers of the OSI Model.**
 >We will be looking at the raw bytes of the packets
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/871677bb-fe4a-4619-ada9-47ab72fd9742)
 
 
 
 *Answer the following questions (1 point each):*
 
-![image](https://github.com/lorena-castillo/NET_215/assets/90153977/d64a43c2-443b-42bd-a08d-618b90000081)
+
+
+
 
 *How many bytes are included in the header?*
 *Which bytes represent the destination MAC? Which bytes represent the source MAC?*
