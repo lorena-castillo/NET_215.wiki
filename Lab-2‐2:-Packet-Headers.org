@@ -13,6 +13,7 @@ Net-215
 
 *Answer the following questions (1 point each):*
 
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/d64a43c2-443b-42bd-a08d-618b90000081)
 
 *How many bytes are included in the header?*
 *Which bytes represent the destination MAC? Which bytes represent the source MAC?*
