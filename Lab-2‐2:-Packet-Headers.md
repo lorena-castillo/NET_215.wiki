@@ -33,3 +33,8 @@ Net-215
 ![image](https://github.com/lorena-castillo/NET_215/assets/90153977/3ab557e3-004b-4988-a01e-1e663602ff03)
 
 > These are the destination MAC starting from  (84:17:ef:eb:d1:bb)
+
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/9e83d1e4-b687-4d9e-a9cc-b49b05cec862)
+
+
+>These are the source MAC bytes address (28:3a:4d:84:e1:7f)
