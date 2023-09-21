@@ -11,3 +11,8 @@ Net-215
 
 
 
+*Answer the following questions (1 point each):*
+
+
+*How many bytes are included in the header?*
+*Which bytes represent the destination MAC? Which bytes represent the source MAC?*
