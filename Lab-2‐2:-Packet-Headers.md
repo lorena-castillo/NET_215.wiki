@@ -29,3 +29,7 @@ Net-215
 
 
 *Which bytes represent the destination MAC? Which bytes represent the source MAC?*
+
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/3ab557e3-004b-4988-a01e-1e663602ff03)
+
+> These are the destination MAC starting from  (84:17:ef:eb:d1:bb)
