@@ -62,3 +62,4 @@ There are 32 Bytes in the Etherne header however in the ARP type we only have  2
 
 
 1. Why is there a footer/padding included in the response packet? (Hint: Check out the 'ARP Request' section at
+>The EtherType value 0x0806 in an ARP packet tells us it's an ARP packet. Both the ARP Request and ARP Response have the same size because they include the same amount of padding to match the Ethernet frame size.
