@@ -8,7 +8,11 @@ Net-215
 
 **Objective: In this lab, students will observe the headers added by various layers of the OSI Model.**
 >We will be looking at the raw bytes of the packets
-![image](https://github.com/lorena-castillo/NET_215/assets/90153977/871677bb-fe4a-4619-ada9-47ab72fd9742)
+
+![image](https://github.com/lorena-castillo/NET_215/assets/90153977/6ffaece7-2817-45f7-b00f-105f46d74395)
+
+
+
 
 
 
