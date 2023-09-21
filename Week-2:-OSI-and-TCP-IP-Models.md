@@ -132,8 +132,7 @@ d.  Data gets passed down through the different layers, it gets encapsulated (wr
 
 
 
-
-#  Class Labs/Activities
+# Class Labs/Activities
 1. Lab 2.1 [OSI observation capture](https://champlain.instructure.com/courses/2088096/modules/items/100526829)
 2. Lab 2.2 [Packet Header](https://champlain.instructure.com/courses/2088096/modules/items/100526831)
 
