@@ -1,0 +1,19 @@
+== NET_215  Network Protocols - Fall 2023 (2023FA)
+
+
+1. Week#1  Course Intro
+1. Week#2 Network Models 
+1. Week#3 layers 2
+1. Week#4 Layers 3
+1. Week#5 Subnetting 1 **Quiz #1**
+1. Week#6 Subnetting 2 **Quiz #2**
+1. Week#7 NAT/IPv6
+1. Week#8 **MIDTERM**
+1. Week#9 TCP
+1. Week#10 UDP , DHCP
+1. Week#11 DNS,VLAN's
+1. Week#12 HTTPs 1 **Quiz 2**
+1. Week#13 HTTPs 2
+1. Week#14 HTTPs 3
+1. Week#15 HTTPs , TLS
+
