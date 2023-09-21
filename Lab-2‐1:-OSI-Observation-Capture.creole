@@ -1,0 +1,30 @@
+Lorena C
+
+Ginter 
+
+NET_215 
+
+
+
+
+----
+
+
+
+                 **   Objective: In this lab, students will observe traffic in a simple LAN**
+
+
+**I. Observe a simple capture - Ping the Default Gateway**
+
+
+**II. Observe a simple capture - Ping outside LAN  IP addresses**
+
+
+
+
+**III. Review the packet headers and relate to the OSI reference model**
+
+
+
+
+
