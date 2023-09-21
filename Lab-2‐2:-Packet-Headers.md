@@ -22,5 +22,5 @@ Net-215
 
 
 
-*How many bytes are included in the header?*
+*How many bytes are included in the header?* There are 14 bytes within the Header 
 *Which bytes represent the destination MAC? Which bytes represent the source MAC?*
